@@ -1,0 +1,6 @@
+customer_id,name,email,phone,registration_date,prosthesis_type,status
+1,Семен Иванов,semen.ivanov@techpro.ru,+7-915-123-45-67,2024-01-20,upper_limb,active
+2,Ольга Смирнова,olga.smirnova@techpro.ru,+7-925-234-56-78,2024-02-25,lower_limb,active
+3,Николай Кузнецов,nikolai.kuznetsov@techpro.ru,+7-935-345-67-89,2024-03-15,upper_limb,active
+4,Татьяна Павлова,tatiana.pavlova@techpro.ru,+7-945-456-78-90,2024-04-10,lower_limb,active
+5,Михаил Синицын,mikhail.sinitsyn@techpro.ru,+7-955-567-89-01,2024-05-20,upper_limb,active
